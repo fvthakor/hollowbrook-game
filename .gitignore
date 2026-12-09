@@ -1,0 +1,22 @@
+# build output and fetched dependencies (CMake re-downloads them)
+build/
+
+# throwaway smoke-test screenshots
+out/
+
+# stray empty folders created by tooling
+undefined/
+docs/missions/undefined/
+
+# binaries
+*.exe
+*.o
+*.obj
+*.a
+
+# editor / OS
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
